@@ -1,31 +1,24 @@
 # Hi, I'm Md. Zahid Hasan 👋
 
-Full-Stack Software Engineer from Dhaka, Bangladesh.
+Software Engineer based in Dhaka, Bangladesh, with 4+ years of professional experience building and maintaining web applications.
 
-I like working on clean interfaces, API integrations, dashboards, authentication, database driven features etc. building useful online apps.
+My full-time roles have included frontend product development, feature delivery, and collaboration on API requirements and integrations. Alongside my employment, I also take on freelance work and build backend-focused projects using Node.js, Express, FastAPI, PostgreSQL, Redis, and related tools.
 
----
+## Featured project
 
-## Tech Stack
+### [Multi-Tenant Event Intelligence Platform](https://github.com/mrzahidxy/event-ticketing)
 
-**Frontend**  
-React · Next.js · TypeScript · Svelte/SvelteKit · Tailwind CSS
+An in-progress project exploring multi-tenant event workflows and data-intensive software architecture. The project brings together ticketing and staff workflows with backend services and event-driven components. The repository README will document the completed and verified implementation.
 
-**Backend**  
-Node.js · Express.js · FastAPI · REST APIs
+## Technologies
 
-**Database**  
-PostgreSQL · MongoDB · Prisma · Mongoose
+- **Frontend:** TypeScript, React, Next.js, Svelte/SvelteKit
+- **Backend:** Node.js, Express.js, FastAPI, REST APIs
+- **Data:** PostgreSQL, Prisma, MongoDB, Redis, Kafka
+- **Tools and delivery:** Docker, Git, GitHub Actions, CI/CD, Ubuntu VPS, Vercel
 
-**Tools & Platforms**  
-Git · Docker · VPS · CI/CD · Vercel · Stripe · Cloudinary
+## Career direction
 
----
+Software Engineering → Backend/Platform Systems → Distributed & Data-Intensive Systems → AI-Enabled Software
 
-## Current Focus 🚀
-
-- Building full-stack TypeScript projects
-- Improving backend architecture and system design
-- Learning practical DevOps and deployment workflows
-
----
+I’m interested in building reliable software systems that make data and intelligent services useful in real applications.
