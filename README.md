@@ -11,8 +11,4 @@ My full-time roles have included frontend product development, feature delivery,
 - **Data:** PostgreSQL, Prisma, MongoDB, Redis, Kafka
 - **Tools and delivery:** Docker, Git, GitHub Actions, CI/CD, Ubuntu VPS, Vercel
 
-## Career direction
-
-Software Engineering → Backend/Platform Systems → Distributed & Data-Intensive Systems → AI-Enabled Software
-
 I’m interested in building reliable software systems that make data and intelligent services useful in real applications.
