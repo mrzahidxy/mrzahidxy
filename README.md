@@ -1,8 +1,8 @@
 # Hi, I'm Md. Zahid Hasan 👋
 
-Full-Stack Software Engineer based in Dhaka, Bangladesh, with 4+ years of professional experience building and maintaining web applications.
+Full-Stack Software Engineer based in Dhaka, Bangladesh, with 4+ years of professional experience building and maintaining web applications, product interfaces, and API integrations. My work includes e-commerce platforms, administrative systems, and restaurant management software.
 
-My full-time roles have included frontend product development, feature delivery, and collaboration on API requirements and integrations. Alongside my employment, I also take on freelance work and build backend-focused projects using Node.js, Express, FastAPI, PostgreSQL, Redis, and related tools.
+My full-time roles have included frontend product development, feature delivery, and collaboration on API requirements and integrations. Alongside my employment, I take on focused freelance work and build backend applications and SaaS projects. I'm interested in backend architecture, reliable systems, and practical engineering decisions.
 
 ## Technologies
 
